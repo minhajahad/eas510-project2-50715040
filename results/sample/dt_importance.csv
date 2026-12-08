@@ -1,0 +1,31 @@
+,Importance
+number of adults,0.025680468501239683
+number of children,0.003126887122873289
+number of weekend nights,0.03800229511713824
+number of week nights,0.043642653628475955
+car parking space,0.006486640404761206
+lead time,0.35717137577254515
+repeated,0.0005738417526103204
+P-C,0.000584437817917565
+P-not-C,0.00024831233399820127
+average price,0.16914687795550326
+special requests,0.06873474467255643
+year,0.01503845279862386
+month,0.06520608130506056
+day,0.08478681989144572
+type of meal_Meal Plan 1,0.005838324351797952
+type of meal_Meal Plan 2,0.001971821985554244
+type of meal_Meal Plan 3,0.0
+type of meal_Not Selected,0.004273346719922145
+room type_Room_Type 1,0.005978392146646336
+room type_Room_Type 2,0.0012571252638833904
+room type_Room_Type 3,0.0
+room type_Room_Type 4,0.0035504495251857653
+room type_Room_Type 5,0.0016129386184647254
+room type_Room_Type 6,0.0004843650722078645
+room type_Room_Type 7,0.00011680196895385771
+market segment type_Aviation,0.000565707271686395
+market segment type_Complementary,9.084597585300047e-05
+market segment type_Corporate,0.000994979735532862
+market segment type_Offline,0.0014344485726456337
+market segment type_Online,0.09340056371691625
